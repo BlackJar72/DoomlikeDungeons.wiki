@@ -4,4 +4,5 @@ Learn about:
 
 * The [[config file]]
 * [[Themes]]
+* [[Commands]]
 * The [[API]]
