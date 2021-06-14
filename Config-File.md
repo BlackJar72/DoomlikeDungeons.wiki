@@ -58,9 +58,11 @@ These are for developer use in testing and debugging and should not be turned on
 **ThinSpawners:** If set to true (default) dungeons will thin their spawners to a level close to average for a large size dungeon.  This is to prevent tiny and small dungeons from being so packed the mobs spawn faster than you can attack (yes, I've seen that happen in older version).
 
 ## Loot Settings
-Perhaps the complex part of the config.  This can change both the quatity and quality of loot.  To understand how this works, the number of items put into a chest is determined by:
+Perhaps the complex part of the config.  This can change both the quantity and quality of loot.  To understand how this works, the number of items put into a chest is determined by:
 
-`random.nextInt(A1 + (RoomDifficulty / B1)) + C1` for basic chests and `random.nextInt(A2 + (RoomDifficulty / B2)) + C2` per category for treasure chests (though ones sitting on harder spawners in the middle of "boss" rooms).  For example, if the room difficulty was A1 was 3, B1 was 2, C1 was 2, and the room difficulty was four, it would roll a number between 0 and 4 and and 2, for 2 to 6 item; this is because 4/2 = 2, 4+3 = 5, and random.nextInt(5) gives 0 to 4 -- 0 to one less than the number it was given -- and then it add C1, which is 2.  To put it diffently, A is the starting "dice" size, B divides the level to tell how much bigger to make the die (so it doesn't increase too much), and C is a base number of items to add on automatically (so C is the minimum number of items).
+`random.nextInt(A1 + (RoomDifficulty / B1)) + C1` for basic chests and `random.nextInt(A2 + (RoomDifficulty / B2)) + C2` per category for treasure chests (though ones sitting on harder spawners in the middle of "boss" rooms).
+
+For example, if A1 was 3, B1 was 2, C1 was 2, and the room difficulty was 4, it would roll a number between 0 and 4 and add 2, for 2 to 6 items.  This is because 4/2 = 2, 4+3 = 5, and random.nextInt(5) gives 0 to 4 -- 0 to one less than the number it was given -- and then it adds C1, which is 2.  To put it differently, A is the starting "dice" size, B divides the level to tell how much bigger to make the die (so it doesn't increase too much), and C is a base number of items to add on automatically (so C is the minimum number of items).
 
 Once again, A1, B1, and C1 apply to normal chests and effect the total number of items, while A2, B2, and C2 apply to the "boss" chests and effect the number of items from each category since these chests contain gear, health, and loot items.
 
