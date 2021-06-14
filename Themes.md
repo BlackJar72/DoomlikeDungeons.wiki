@@ -16,33 +16,33 @@ This is simply the version number of the theme file format.  This is important s
 
 These fields determine where the dungeons can generate as well as special feature and the kind of dungeon it represents.
 
-# Biomes
+### Biomes
 **Biomes** lists Forge biome dictionary types where this theme can be used. This is so that they can be added to modded biome without having to know the name of the specific biome.  Note that BEACH is simply considered water and so not really used.
 
-# NotInBiomes
+### NotInBiomes
 **NotInBiomes** lists Forge biome types where this theme is not allowed to be used.  For example, overworld dungeons will forbit the type NETHER, since some mods add modded nether biomes with other types attached.
 
-# BiomeWhiteList
+### BiomeWhiteList
 **BiomeWhiteList** lists specific biome where it should be used by their Minecraft resource location.
 
-# BiomeBlackList
+### BiomeBlackList
 **BiomeBlackList** lists specific biome where it should _not_ be used by their Minecraft resource location.
 
-# Type
+### Type
 **Type** lists type descriptions telling what kind of dungeon it is (sort-of like my own biome dictionary for dungeons).  This is used when other mods add mobs on their own, to make sure the dungeon contains mobs that fit the theme.
 
 Valid type descriptions include: DUNGEON, NECRO (for tomb/crypt dungeons), URBAN, FOREST, PLAINS, MOUNTAIN, SWAMP, WATER, DESERT, WASTELAND, JUNGLE, FROZEN, FIERY, NETHER, END, MUSHROOM, MAGICAL, SHADOW, and PARADISE
 
-# Flags
+### Flags
 **Flags** lists optional flag telling something that might be used to help generate the dungeon.  Currently, the only flags are SWAMP (which effects liquid placement) and HARD (which will cause chest loot to be treated as a level higher than normal to represent dungeon-wide challenges such being underwater or have difficult floors).
 
-#DimensionWhitelist
+### DimensionWhitelist
 **DimensionWhitelist** lists dimensions this dungeon is restricted to, mostly for dungeons intended to generate in.
 
-# minY and maxY
+### minY and maxY
 **minY** and **maxY** define the lowest and highest altitude for the dungeons base floor height.  The dungeon will randomly pick a number between these to use as the Y coordinate for its rooms.
 
-# ChestsFile
+### ChestsFile
 **ChestsFile** lists the chest file to use, in case a theme should generate with special loot.
 
 ## Style Elements: Dungeon Characteristics and Architecture
