@@ -2,7 +2,7 @@
 
 **/dldreload** will reload the config file at run-time and from in game. This effective reverses any API based config changes.
 
-**/dlddimid** will show the player's current dimension. Good if using with Multiverse (etc.) in a Cauldron (MCPC+) server.
+**/dlddimid** will show the player's current dimension. Good if using with Multiverse (etc.) in a Cauldron (MCPC+) server, where you might need to configure for other worlds that Bukkit plugins usually list only by name.
 
 **/dldInstallThemes** will (re)install and default themes that are missing. It will not overwriting any themes that exist.
 
