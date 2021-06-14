@@ -1,8 +1,18 @@
-Welcome to the DoomlikeDungeons wiki!
+# Welcome to the DoomlikeDungeons wiki!
 
-Learn about:
+### Configuring the Mod
 
 * The [[config file]]
 * [[Themes]]
+* [[Block Families]]
+* [[Loot]]: chests.cfg and other chest files
 * [[Commands]]
+
+### Accessing the Mod from Other Mods _(for mod developers)_
+
+* Using the [[deobf and src jars]]
 * The [[API]]
+
+### How it Works
+
+...coming soon...?
