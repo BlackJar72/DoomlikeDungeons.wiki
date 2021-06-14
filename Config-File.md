@@ -64,7 +64,7 @@ Perhaps the complex part of the config.  This can change both the quatity and qu
 
 Once again, A1, B1, and B2 apply to normal chests and effect the total number of items, while A2, B2, and C2 apply to the "boss" chests and effect the number of items from each category since these chests contain gear, health, and loot items.
 
-**Loot Bonus:** This is a number of difficulty levels to add to every single room.
+**Loot Bonus:** This is a number of difficulty levels to add to every single chest, causing loot to be place as if the room were that much harder.  One is the default.  When editing this you can go from pathetic to overpowered with just a few numbers up; test as see what you like.
 
 **NerfEpicLoot:** If this is turned on level 8 loot (the highest tier, originally only intended if you had something like a Wither Boss spawner). Maybe fighting multiple Withers has earned you a bonus beacon or an everlasting god-pick, but just how many of those items should you find just laying around with non-boss-tier spawners?  Technically, if turned out it will treat level 8 loot as level 10, with levels in between being treated as level 7, unless the spawner is for bosses.  Also, anytime a level 8 item is given without a boss spawner present it will decrease the effective level other loot by one, so as to limit the number of times that can happen.
 
