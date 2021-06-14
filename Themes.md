@@ -55,7 +55,7 @@ These fields determine how common certain architectural features occur.  This pr
 * NONE	 0% chance or 0 instances
 * FEW 	 10% chance or 1 instance
 * SOME	 30% chance or 3 instances
-* PLENTy 50% chance or 5 instances
+* PLENTY 50% chance or 5 instances
 * HEAPS	 90% chance or 9 instances
 * ALWAYS 100% chance or 10 instances
 
