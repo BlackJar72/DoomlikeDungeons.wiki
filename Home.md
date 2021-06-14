@@ -5,7 +5,7 @@
 * The [[config file]]
 * [[Themes]]
 * [[Block Families]]
-* [[Loot]]: chests.cfg and other chest files
+* [[Loot|Loot Chests]]: chests.cfg and other chest files
 * [[Commands]]
 
 ### Accessing the Mod from Other Mods _(for mod developers)_
