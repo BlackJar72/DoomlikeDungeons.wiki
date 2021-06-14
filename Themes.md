@@ -90,7 +90,7 @@ This determines how symmetrical a room will be. It is called twice for each room
 This is how likely a room will change blocks between rooms, checked separately for walls, floors, ceilings, pillars, liquid, and fences. Dungeons with high variability will seem very random, with new blocks often selected for each room.  Moderate levels will typically have gradual transitions with some blocks kept and other changed until hitting another room already generated.  Moderately low will often have rooms cluster into zones built with the same blocks, while very low variability can lead to entire dungeons using the same blocks throughout.
 
 ### degeneracy
-This is the chance a room will not replace air blocks when being built.  If this is selected, the ceiling and walls may allow caves of other structures to cut through them, effectively merging with the dungeon.  If selected once it will try again, and if selected twice the floors may also have such cut-throughs; though hubrooms (entrance and loot/boss) rooms never allow floors to degenerate, and valid paths will always be maintained through the floors to cross the room and access chests.
+This is the chance a room will not replace air blocks when being built.  If this is selected, the ceiling and walls may allow caves or other structures to cut through them, effectively merging with the dungeon.  If selected once it will try again, and if selected twice the floors may also have such cut-throughs. Hubrooms (entrance and loot/boss) rooms never allow floors to degenerate, and valid paths will always be maintained as walkways to cross the room.
 
 ### complexity
 This is simply the number of features the dungeon will try to place in each room.  Examples being walls, pillars, liquids, platforms, and depressions.  This is also used to determine if a room will have a whole room pattern, one big pattern filling the entire room (most common in moderate levels of complexity).
@@ -121,6 +121,19 @@ Block list names may be repeated to add more blocks to the list.  Adding a block
 
 ## Mob Elements
 
+This lists mobs by to be placed in the dungeon, sorted by difficulty tiers.  The names of these is based on names used in the Minefantasy I mod, for anyone interested. Most vanilla mobs belong in the first two categories.
 
+### commonMobs
+This is for basic mobs like skeletons, zombies, and spiders.  These mobs are weak, stupid, and usually pose little threat to a well equip player unless in great numbers (or if the player is stupidly reckless).
 
+### hardMobs
+This is for slighly more dangerous basic mobs, like creepers, cave spiders, wither skeletons, and endermen.
 
+###bruteMobs
+This is for tough, beefy mobs, or those that are otherwise very dangerous. Minefantasy, from which the label "brute" was barrowed classified its minotaurs and basilisks as "brute."  Most Dungeon mobs and many of Lycanites mobs fit here.  The only vanilla mob used place at this level are witch, though it just barely makes the cut -  illagers might also fit, barely, though spawning persistent mobs is probably a bad idea.
+
+###eliteMobs
+This is for mini-boss tier mobs, really tough and possibly intelligent badies.  Minefantasy called its dragons and skeletal knights (which emulated a skill, well equip PvP play quite well) "elite." The rakshasa and fallen angel from dungeon mobs would belong in this category, as would some of Lycanites more powerful mobs.
+
+###bossMobs
+This is for true on par with The Wither and Ender Dragon; just remember huge mobs (like the Drago) will not have room to spawn and so should not be used!  These will only be found if the difficulty is turned up in the config file, and only be common if set to level 5 ("nightmare").  This is purely a description of the mobs power level, and has nothing to do with its roll in the dungeon.  A hard or brute mob could be in the "boss" spawn on normal difficulty.  Remember, multiple "elite" minibosses together could easily be equivalent to a boss fight.
