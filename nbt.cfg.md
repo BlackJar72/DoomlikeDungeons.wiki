@@ -8,7 +8,7 @@ Thanks to **Hubry** for adding this to the code base, as I didn't even know it w
 
 Hear HEALTH1 because the label that is needed in chests.cfg (or another loot file). Json just tell you are using the JSON method.  The rest, found between the curly braces, is interpreted by Minecraft in a standard way the game uses to get NBT from JSON.
 
-For defining entire NBT tags in one go, the JSON "type" can be used. To define a tag, copy the output of a command like "/blockdata <x> <y> <z> {}", pointed at a chest containing desired items, then put the NBT tag of the item you want to copy.
+For defining entire NBT tags in one go, the JSON "type" can be used. To define a tag, copy the output of a command like "`/blockdata <x> <y> <z> {}`", pointed at a chest containing desired items, then put the NBT tag of the item you want to copy.
 
 ## The Hard Way
 
