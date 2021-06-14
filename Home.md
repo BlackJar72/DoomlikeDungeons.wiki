@@ -6,6 +6,7 @@
 * [[Themes]]
 * [[Block Families]]
 * [[Loot|Loot Chests]]: chests.cfg and other chest files
+* [[nbt.cfg]]
 * [[Commands]]
 
 ### Accessing the Mod from Other Mods _(for mod developers)_
