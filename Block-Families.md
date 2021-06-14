@@ -14,7 +14,7 @@ Block families are stored in json files (yes, I actually used a standard format 
   ]
 }` 
 
-The name field tells the name used to reference the block family in [[theme files|Themes]]; this would be called _$mixed_cobble_ to use it in a theme, where it would added to a block list as though it were a single block.  The block names are the resource locations used by Minecraft, and can be blocks from mods (simple replace "minecraft" with the mod ID).  Sub-blocks (alternate block states) can be reference through metadata by placing the metadata number in parenthesis after the resource location, just like in theme block lists.  For example: 
+The name field tells the name used to reference the block family in [[theme files|Themes]]; this would be called _$mixed_cobble_ to use it in a theme, where it would added to a block list as though it were a single block.  The block names are the resource locations used by Minecraft, and can be blocks from mods (simple replace "minecraft" with the mod ID).  Sub-blocks (alternate block states) can be reference through metadata by placing the metadata number in parentheses after the resource location, just like in theme block lists.  For example: 
 
 `{
   "name": "mixed_bricks_3",
@@ -24,5 +24,7 @@ The name field tells the name used to reference the block family in [[theme file
     "minecraft:stonebrick(2)"
   ]
 }` 
+
+Any number of blocks can be included, and they can be duplicated to increase the chance of a block being used.  A cool use for this would be using all variants of the Chisel mod's hieroglyphics block to create walls of believable (though meaningless) hieroglyphic writing.
 
 Block families are found under _config/DLDungeonsJBG/BlockFamilies_, and must be there to work, otherwise the mode won't find them.
