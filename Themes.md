@@ -129,11 +129,11 @@ This is for basic mobs like skeletons, zombies, and spiders.  These mobs are wea
 ### hardMobs
 This is for slighly more dangerous basic mobs, like creepers, cave spiders, wither skeletons, and endermen.
 
-###bruteMobs
+### bruteMobs
 This is for tough, beefy mobs, or those that are otherwise very dangerous. Minefantasy, from which the label "brute" was barrowed classified its minotaurs and basilisks as "brute."  Most Dungeon mobs and many of Lycanites mobs fit here.  The only vanilla mob used place at this level are witch, though it just barely makes the cut -  illagers might also fit, barely, though spawning persistent mobs is probably a bad idea.
 
-###eliteMobs
+### eliteMobs
 This is for mini-boss tier mobs, really tough and possibly intelligent badies.  Minefantasy called its dragons and skeletal knights (which emulated a skill, well equip PvP play quite well) "elite." The rakshasa and fallen angel from dungeon mobs would belong in this category, as would some of Lycanites more powerful mobs.
 
-###bossMobs
+### bossMobs
 This is for true on par with The Wither and Ender Dragon; just remember huge mobs (like the Drago) will not have room to spawn and so should not be used!  These will only be found if the difficulty is turned up in the config file, and only be common if set to level 5 ("nightmare").  This is purely a description of the mobs power level, and has nothing to do with its roll in the dungeon.  A hard or brute mob could be in the "boss" spawn on normal difficulty.  Remember, multiple "elite" minibosses together could easily be equivalent to a boss fight.
