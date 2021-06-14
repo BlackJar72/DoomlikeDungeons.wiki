@@ -25,3 +25,4 @@ The name field tells the name used to reference the block family in [[Themes|the
   ]
 }` 
 
+Block families are found under _config/DLDungeonsJBG/BlockFamilies_, and must be there to work, otherwise the mode won't find them.
