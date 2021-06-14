@@ -24,12 +24,12 @@ These are for developer use in testing and debugging and should not be turned on
 
 **Difficulty:** How hard the dungeons should be; this will affect the frequency and difficulty of mobs spawners.
 
-0: No spawners or chests
-1: Baby level ("I'm too young to die!")
-2: Noob level ("Hey, not too rough!")
-3: Default level ("Hurt me plenty!")
-4: Hard level ("Ultra-Violence!")
-5: Crazy level ("Nightmare!")
+* 0: No spawners or chests
+* 1: Baby level ("I'm too young to die!")
+* 2: Noob level ("Hey, not too rough!")
+* 3: Default level ("Hurt me plenty!")
+* 4: Hard level ("Ultra-Violence!")
+* 5: Crazy level ("Nightmare!")
 
 **NeverInBiomeTypes:** List any biome types you don't want dungeons to ever spawn in; default list consists only of "END" but any valid biome dictionary type will do. These must be types from the Forge biome dictionary, using the names of actual biomes will not work!
 
