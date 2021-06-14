@@ -61,7 +61,9 @@ These fields determine how common certain architectural features occur.  This pr
 
 This is complicated by the fact that some features are determined as room styles while most are features that could appear in a room.  Also, the order of checking for a feature is shuffled for each room to give rooms some character of their own and to avoid universal biases for all dungeons (which would happen if they were always checked in order); 100% chance of liquid may not produce a liquid if "wall" or "pillar" is checked first and selected. 
 
-For example, the common theme lists _"naturals =  5,  10, 25, 10, 15,  5"_, which refers to cave-like areas.  Adding the numbers gets 70, so 5 in 70 dungeons with this theme will have no cave like areas, only normal rooms, while 5 in 70 will be all cave like and 25 in 70 will have about 30% of their rooms be cave like (30% chance on each room).
+For example, the common theme lists...
+ `"naturals =  5,  10, 25, 10, 15,  5"`
+... which refers to cave-like areas.  Adding the numbers gets 70, so 5 in 70 dungeons with this theme will have no cave like areas, only normal rooms, while 5 in 70 will be all cave like and 25 in 70 will have about 30% of their rooms be cave like (30% chance on each room).
 
 ### outside
 This determines the chance that room will lack walls and ceiling, being effectively and outdoor area.  This is used prominently in the nether theme.
