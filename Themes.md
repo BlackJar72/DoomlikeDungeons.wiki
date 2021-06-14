@@ -43,7 +43,7 @@ Valid type descriptions include: DUNGEON, NECRO (for tomb/crypt dungeons), URBAN
 **minY** and **maxY** define the lowest and highest altitude for the dungeons base floor height.  The dungeon will randomly pick a number between these to use as the Y coordinate for its rooms.
 
 ### ChestsFile
-**ChestsFile** lists the chest file to use, in case a theme should generate with special loot.
+**[[ChestsFile|Loot Chests]]** lists the chest file to use, in case a theme should generate with special loot.
 
 ### buildFoundation
 buildFoundation if present and true the dungeon will build platforms under itself until hitting some kind of ground material (such as stone or dirt).  This is intended for outdoor/above ground dungeons.  The only default theme to use this is nether.
