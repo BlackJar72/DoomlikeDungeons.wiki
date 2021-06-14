@@ -4,7 +4,7 @@ Block families are a way to add random mixes of blocks to dungeons, similar to t
 
 ## How to Make Block Families
 
-Block families are stored in json files (yes, I actually used a standard format for once), and simply list all the blocks in the family.  For example, here is the code from mixedcobble.json, which imitates the the mix of cobblestones types found in vanilla dungeons:
+Block families are stored in JSON files (yes, I actually used a standard format for once), and simply list all the blocks in the family.  For example, here is the code from mixedcobble.json, which imitates the the mix of cobblestones types found in vanilla dungeons:
 
 `{
   "name": "mixed_cobble",
