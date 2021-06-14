@@ -75,7 +75,7 @@ The chance that a feature added to the room will be liquid.
 The name is misleading, and should have been called "doors."  This is actually determines the number of door initially placed in a room, from which a new room may grow.  If no room is behind them, they will later be removed.
 
 ### islands
-This should have been called subrooms.  This is the chance a feature will become a smaller room inside the room (but may fail if there isn't room to make room big enough to be a legitimate room.
+This should have been called subrooms.  This is the chance a feature will become a smaller room inside the room (but may fail if there isn't space to make room big enough to be a legitimate room).
 
 ### pillars
 The chance a feature will become a pillar, where a pillar is basically a 1x1 wall section with (probably) different block.
@@ -84,7 +84,7 @@ The chance a feature will become a pillar, where a pillar is basically a 1x1 wal
 The chance an outdoor room will have (one high) fences placed where the walls would have been.
 
 ### symmetry
-This determines how symmetrical a room will be. It is called twice for each room, and the number of times it comes up determines the degrees of symmetry. With 0 degrees nothing the room will look very chaotic, with random features scattered around it. One degree of symmetry may either reflect on the X axis, reflect on the Z axis, try to reflect across a diagonal, or produce 180 rotational symmetry in which all features are duplicated rotated 180 degrees around the center of the room.  Two degrees of symmetry may either reflect across both the X and Z axes, or may be "swirled" with 90% rotation symmetry in which each corner is 90% rotation of the one before it going around the room (like a pinwheel, or a swastika if you want to go there).
+This determines how symmetrical a room will be. It is called twice for each room, and the number of times it comes up determines the degrees of symmetry. With 0 degrees nothing the room will look very chaotic, with random features scattered around it. One degree of symmetry may either reflect on the X axis, reflect on the Z axis, try to reflect across a diagonal, or produce 180 rotational symmetry in which all features are duplicated rotated 180 degrees around the center of the room.  Two degrees of symmetry may either reflect across both the X and Z axes, or may be "swirled" with 90 degree rotational symmetry in which each corner is 90% rotation of the one before it going around the room (like a pinwheel, or a swastika if you want to go there).
 
 ### variability
 This is how likely a room will change blocks between rooms, checked separately for walls, floors, ceilings, pillars, liquid, and fences. Dungeons with high variability will seem very random, with new blocks often selected for each room.  Moderate levels will typically have gradual transitions with some blocks kept and other changed until hitting another room already generated.  Moderately low will often have rooms cluster into zones built with the same blocks, while very low variability can lead to entire dungeons using the same blocks throughout.
