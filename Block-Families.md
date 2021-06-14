@@ -14,7 +14,7 @@ Block families are stored in json files (yes, I actually used a standard format 
   ]
 }` 
 
-The name field tells the name used to reference the block family in [[theme files|Themes]]; this would be called _$mixed_cobble_ to use it in a theme, where it would added to a block list as though it were a single block.  The block names are the resource locations used by Minecraft, and can be blocks from mods (simple replace "minecraft" with the mod ID).  Sub-blocks (alternate block states) can be reference through metadata by placing the metadata number in parentheses after the resource location, just like in theme block lists.  For example: 
+The name field tells the name used to reference the block family in [[theme files|Themes#block-elements]]; this would be called _$mixed_cobble_ to use it in a theme, where it would added to a block list as though it were a single block.  The block names are the resource locations used by Minecraft, and can be blocks from mods (simple replace "minecraft" with the mod ID).  Sub-blocks (alternate block states) can be reference through metadata by placing the metadata number in parentheses after the resource location, just like in theme block lists.  For example: 
 
 `{
   "name": "mixed_bricks_3",
