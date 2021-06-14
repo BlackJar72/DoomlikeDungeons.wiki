@@ -45,6 +45,62 @@ Valid type descriptions include: DUNGEON, NECRO (for tomb/crypt dungeons), URBAN
 ### ChestsFile
 **ChestsFile** lists the chest file to use, in case a theme should generate with special loot.
 
+### buildFoundation
+buildFoundation if present and true the dungeon will build platforms under itself until hitting some kind of ground material (such as stone or dirt).  This is intended for outdoor/above ground dungeons.  The only default theme to use this is nether.
+
 ## Style Elements: Dungeon Characteristics and Architecture
 
-These fields determine how common certain architectural features occur.  
+These fields determine how common certain architectural features occur.  This probably the most complicated and difficult to explain of all theme section, since it basically lists probabilities of probabilities.  It's also the part most strongly influenced by Oblige, though some fields have different meanings than in Oblige.  Each list of numbers represents relative chances of a dungeon using the theme to have a certain chance of a feature appearing (or number of features for a few).  They are:
+
+* NONE	 0% chance or 0 instances
+* FEW 	 10% chance or 1 instance
+* SOME	 30% chance or 3 instances
+* PLENTy 50% chance or 5 instances
+* HEAPS	 90% chance or 9 instances
+* ALWAYS 100% chance or 10 instances
+
+This is complicated by the fact that some features are determined as room styles while most are features that could appear in a room.  Also, the order of checking for a feature is shuffled for each room to give rooms some character of their own and to avoid universal biases for all dungeons (which would happen if they were always checked in order); 100% chance of liquid may not produce a liquid if "wall" or "pillar" is checked first and selected. 
+
+For example, the common theme lists _"naturals =  5,  10, 25, 10, 15,  5"_, which refers to cave-like areas.  Adding the numbers gets 70, so 5 in 70 dungeons with this theme will have no cave like areas, only normal rooms, while 5 in 70 will be all cave like and 25 in 70 will have about 30% of their rooms be cave like (30% chance on each room).
+
+### outside
+This determines the chance that room will lack walls and ceiling, being effectively and outdoor area.  This is used prominently in the nether theme.
+
+### liquids
+The chance that a feature added to the room will be liquid.
+
+### subrooms
+The name is misleading, and should have been called "doors."  This is actually determines the number of door initially placed in a room, from which a new room may grow.  If no room is behind them, they will later be removed.
+
+### islands
+This should have been called subrooms.  This is the chance a feature will become a smaller room inside the room (but may fail if there isn't room to make room big enough to be a legitimate room.
+
+### pillars
+The chance a feature will become a pillar, where a pillar is basically a 1x1 wall section with (probably) different block.
+
+### fences
+The chance an outdoor room will have (one high) fences placed where the walls would have been.
+
+### symmetry
+This determines how symmetrical a room will be. It is called twice for each room, and the number of times it comes up determines the degrees of symmetry. With 0 degrees nothing the room will look very chaotic, with random features scattered around it. One degree of symmetry may either reflect on the X axis, reflect on the Z axis, try to reflect across a diagonal, or produce 180 rotational symmetry in which all features are duplicated rotated 180 degrees around the center of the room.  Two degrees of symmetry may either reflect across both the X and Z axes, or may be "swirled" with 90% rotation symmetry in which each corner is 90% rotation of the one before it going around the room (like a pinwheel, or a swastika if you want to go there).
+
+### variability
+This is how likely a room will change blocks between rooms, checked separately for walls, floors, ceilings, pillars, liquid, and fences. Dungeons with high variability will seem very random, with new blocks often selected for each room.  Moderate levels will typically have gradual transitions with some blocks kept and other changed until hitting another room already generated.  Moderately low will often have rooms cluster into zones built with the same blocks, while very low variability can lead to entire dungeons using the same blocks throughout.
+
+### degeneracy
+This is the chance a room will not replace air blocks when being built.  If this is selected, the ceiling and walls may allow caves of other structures to cut through them, effectively merging with the dungeon.  If selected once it will try again, and if selected twice the floors may also have such cut-throughs; though hubrooms (entrance and loot/boss) rooms never allow floors to degenerate, and valid paths will always be maintained through the floors to cross the room and access chests.
+
+### complexity
+This is simply the number of features the dungeon will try to place in each room.  Examples being walls, pillars, liquids, platforms, and depressions.  This is also used to determine if a room will have a whole room pattern, one big pattern filling the entire room (most common in moderate levels of complexity).
+
+### verticle
+This determines the amount of verticality (yes, I misspelled it) in dungeons.  This affect both the ceiling heights of rooms and the likelihood of height changing feature (platforms and depression/pits) being selected as features.
+
+### entrances
+This is the chance a hub-room will become an entrance.  Those which do not become entrance will become destinations (aka, "loot rooms" or "boss rooms").  This is also influence by some config settings.
+
+### naturals
+This is the chance that a room will generate as cave-like area.  These areas are very chaotic and usually (not always) use blocks from _caveblock_ list (usually containing more natural materials like stone and sandstone).
+
+
+
