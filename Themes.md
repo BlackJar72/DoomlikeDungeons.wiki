@@ -104,5 +104,23 @@ This is the chance a hub-room will become an entrance.  Those which do not becom
 ### naturals
 This is the chance that a room will generate as cave-like area.  These areas are very chaotic and usually (not always) use blocks from _caveblock_ list (usually containing more natural materials like stone and sandstone).
 
+## Block Elements
+
+These are simply lists of blocks that can be selected to build with.  Each room will pick one for each category to be built from.  In recent versions there can also be block families, which allow several blocks to be grouped together and used to build by selecting a random block from the family each time a block is placed while building.  Blocks are listed as their Minecraft resource location (mod id:block name, for example "minecraft:stonebrick"), while block families are list with the dollar sign followed by their family name (for example, "$mixed_cobble"). It is important there is no whitespace in any of these name (and there should not be according to Minecraft standards).  These are all pretty straightforward.
+
+* **walls** lists blocks used to build walls.
+* **floors** lists blocks used to build floors.
+* **ceilings** lists blocks used to build ceilings.
+* **fencing** lists blocks used to build fences for outdoor areas.
+* **liquid** lists blocks used to fill pools of liquid (they don't need to actually be liquid, maybe the water froze or dried up).
+* **pillarBlock** lists blocks used to build pillars
+* **caveblock** lists blocks used to build the walls, floor, and ceilings of "natural" areas.  These rooms will use the same block for all three unless they randomly decide to use normal room blocks (rare, but can happen).
+* **air** blocks used for air, and should usually just be air for most dungeon, though you could get creative.  In the default themes this is used to make oceanic dungeons be filled with water, while all other themes keep it as air.
+
+Block list names may be repeated to add more blocks to the list.  Adding a block more than once gives it more chances of being pick, one for each time it's listed.
+
+## Mob Elements
+
+
 
 
