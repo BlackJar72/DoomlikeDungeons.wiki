@@ -2,7 +2,7 @@
 
 ### Configuring the Mod
 
-* The [[config file]]
+* The [[Config File]]: DLDungeonsJBG.cfg
 * [[Themes]]
 * [[Block Families]]
 * [[Loot|Loot Chests]]: chests.cfg and other chest files
