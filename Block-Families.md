@@ -27,4 +27,4 @@ The name field tells the name used to reference the block family in [[theme file
 
 Any number of blocks can be included, and they can be duplicated to increase the chance of a block being used.  A cool use for this would be using all variants of the Chisel mod's hieroglyphics block to create walls of believable (though meaningless) hieroglyphic writing.
 
-Block families are found under _config/DLDungeonsJBG/BlockFamilies_, and must be there to work, otherwise the mode won't find them.
+Block families are found under _config/DLDungeonsJBG/BlockFamilies_, and must be there to work, otherwise the mod won't find them.
