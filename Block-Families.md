@@ -1,6 +1,6 @@
 ## What are Block Families?
 
-Block families are a way to add random mixes of blocks to dungeons, similar to the way vanilla "dungeons" mix normal and mossy cobblestone.  They group related blocks they should that will then be select from randomly for each block placed while building with the family.  Of course, related can mean whatever you want, really this just groups blocks that can be used.
+Block families are a way to add random mixes of blocks to dungeons, similar to the way vanilla "dungeons" mix normal and mossy cobblestone.  They group related blocks that will then be select from randomly for each block placed while building with the family.  Of course, related can mean whatever you want, really this just groups blocks that will be mixed when building.
 
 ## How to Make Block Families
 
