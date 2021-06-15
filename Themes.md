@@ -124,10 +124,10 @@ Block list names may be repeated to add more blocks to the list.  Adding a block
 This lists mobs by to be placed in the dungeon, sorted by difficulty tiers.  The names of these is based on names used in the Minefantasy I mod, for anyone interested. Most vanilla mobs belong in the first two categories.
 
 ### commonMobs
-This is for basic mobs like skeletons, zombies, and spiders.  These mobs are weak, stupid, and usually pose little threat to a well equip player unless in great numbers (or if the player is stupidly reckless). "Basic" here does not mean vanilla, just common place low level mob.
+This is for basic mobs (whether vanilla or modded) like skeletons, zombies, and spiders.  These mobs are weak, stupid, and usually pose little threat to a well equip player unless in great numbers (or if the player is stupidly reckless).
 
 ### hardMobs
-This is for slighly more dangerous basic mobs, like creepers, cave spiders, wither skeletons, and endermen.
+This is for slighly more dangerous basic mobs, like creepers, cave spiders, wither skeletons, blazes, and endermen.
 
 ### bruteMobs
 This is for tough, beefy mobs, or those that are otherwise very dangerous. Minefantasy, from which the label "brute" was barrowed classified its minotaurs and basilisks as "brute."  Most Dungeon mobs and many of Lycanites mobs fit here.  The only vanilla mob usually placed at this level are witches, though they just barely make the cut -  illagers might also fit, barely, though spawning persistent mobs is probably a bad idea.
