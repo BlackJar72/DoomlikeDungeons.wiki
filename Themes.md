@@ -42,6 +42,23 @@ Valid type descriptions include: DUNGEON, NECRO (for tomb/crypt dungeons), URBAN
 ### minY and maxY
 **minY** and **maxY** define the lowest and highest altitude for the dungeons base floor height.  The dungeon will randomly pick a number between these to use as the Y coordinate for its rooms.
 
+### sizes
+**sizes** lists the relative chances of getting dungeons of the mods five size categories.  For example, the default uban theme lists:
+
+`sizes =  2, 5, 10, 5, 1`
+
+Since those numbers there add up to 23, that mean a 2 in 23 (2:23) chance for tiny, 5:23 chance of small, 10:23 of medium, 5:23 of large, and 1:23 of huge. The numbers don't have to add up to any certain amount, as long as at least one of them is 1 or more.
+
+The meaning of the sizes is as follows:
+
+* **Tiny** dungeons are 5x5 chunks (80 x 80 blocks)
+* **Small** dungeons are 7x7 chunks (112 x 112 blocks)
+* **Medium** dungeons are 9x9 chunks (144 x 144 blocks)
+* **Large** dungeons are 11x11 chunks (176 x 176 blocks)
+* **Huge** dungeons are 13x13 chunks (208 x 208 blocks)
+
+Larger dungeons will have both more rooms and larger rooms, more total chests and spawners, and more hub rooms that may be either entrances or "boss"/"loot" room.
+
 ### ChestsFile
 **[[ChestsFile|Loot Chests]]** lists the chest file to use, in case a theme should generate with special loot.
 
