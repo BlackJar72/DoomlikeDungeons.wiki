@@ -43,7 +43,7 @@ Valid type descriptions include: DUNGEON, NECRO (for tomb/crypt dungeons), URBAN
 **minY** and **maxY** define the lowest and highest altitude for the dungeons base floor height.  The dungeon will randomly pick a number between these to use as the Y coordinate for its rooms.
 
 ### sizes
-**sizes** lists the relative chances of getting dungeons of the mods five size categories.  For example, the default uban theme lists:
+**sizes** lists the relative chances of getting dungeons of the mods five size categories.  For example, the default urban theme lists:
 
 `sizes =  2, 5, 10, 5, 1`
 
