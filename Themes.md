@@ -147,7 +147,7 @@ This is for basic mobs (whether vanilla or modded) like skeletons, zombies, and 
 This is for slighly more dangerous basic mobs, like creepers, cave spiders, wither skeletons, blazes, and endermen.
 
 ### bruteMobs
-This is for tough, beefy mobs, or those that are otherwise very dangerous. Minefantasy, from which the label "brute" was barrowed classified its minotaurs and basilisks as "brute."  Most Dungeon mobs and many of Lycanites mobs fit here.  The only vanilla mob usually placed at this level are witches, though they just barely make the cut -  illagers might also fit, barely, though spawning persistent mobs is probably a bad idea.  The vanilla mob besting fit the brute category would probably be the ravagers from Minecraft 1.14+.
+This is for tough, beefy mobs, or those that are otherwise very dangerous. Minefantasy, from which the label "brute" was barrowed classified its minotaurs and basilisks as "brute."  Most Dungeon mobs and many of Lycanites mobs fit here.  The only vanilla mob usually placed at this level are witches, though they just barely make the cut -  illagers might also fit, barely, though spawning persistent mobs is probably a bad idea.  The vanilla mob besting fit the brute category would probably be the ravagers from Minecraft 1.14+, which seem to be roughly on par with the minotaurs mentioned above.
 
 ### eliteMobs
 This is for mini-boss tier mobs, really tough and possibly intelligent badies.  Minefantasy called its dragons and skeletal knights (which emulated a skilled, well equip PvP player quite well) "elite." The rakshasa and fallen angel from dungeon mobs would belong in this category, as would some of Lycanite's more powerful mobs.
