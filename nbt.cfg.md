@@ -2,7 +2,7 @@ This file allows you to define NBT data that can be added to chest loot (only, a
 
 ## The Good Way
 
-**_Warning: This is a newer feature and does not work in some older versions (such as for Minecraft 1.7.x)_**
+**_Warning: This is a newer feature and does not work in some older versions (such as for Minecraft 1.7.x); if the default nbt.cfg does not start with a json your version does not support json._**
 
 Thanks to **Hubry** for adding this to the code base, as I didn't even know it was a possibility before.  This is definitely the preferred way to create NBT data, at least as you know the correct JSON string.  To use it do something like this:
 
