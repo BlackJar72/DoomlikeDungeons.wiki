@@ -62,7 +62,7 @@ Perhaps the complex part of the config.  This can change both the quantity and q
 
 `random.nextInt(A1 + (RoomDifficulty / B1)) + C1` for basic chests and `random.nextInt(A2 + (RoomDifficulty / B2)) + C2` per category for treasure chests (though ones sitting on harder spawners in the middle of "boss" rooms).
 
-For example, if A1 was 3, B1 was 2, C1 was 2, and the room difficulty was 4, it would roll a number between 0 and 4 and add 2, for 2 to 6 items.  This is because 4/2 = 2, 4+3 = 5, and random.nextInt(5) gives 0 to 4 -- 0 to one less than the number it was given -- and then it adds C1, which is 2.  To put it differently, A is the starting "dice" size, B divides the level to tell how much bigger to make the die (so it doesn't increase too much), and C is a base number of items to add on automatically (so C is the minimum number of items).
+For example, if A1 was 3, B1 was 2, C1 was 2, and the room difficulty was 4, it would roll a number between 0 and 4 and add 2, for 2 to 6 items.  This is because 4/2 = 2, 3+2 = 5, and random.nextInt(5) gives 0 to 4 -- 0 to one less than the number it was given -- and then it adds C1, which is 2.  To put it differently, A is the starting "dice" size, B divides the level to tell how much bigger to make the die (so it doesn't increase too much), and C is a base number of items to add on automatically (so C is the minimum number of items).
 
 Once again, A1, B1, and C1 apply to normal chests and effect the total number of items, while A2, B2, and C2 apply to the "boss" chests and effect the number of items from each category since these chests contain gear, health, and loot items.
 
