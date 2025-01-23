@@ -1,3 +1,15 @@
+# The new way (for Minecraft 1.19.4 and later)
+
+Good news, as long as you know how to make data packs its easier.  
+
+Inside the data pack, create a folder data/dldungeonjbg/theming/nbt.
+
+In that folder place files with snbt strings you need; these files should contain nothing but the snbt.  Each file will become a tag that can be used on items in your chest files (also now in the data pack) withe name dldungeonsjbg:<filename> where file name is whatever you named the file.  The name of the file should only contain lower case latin letters, numbers, and the underscore -- and whatever you do, absolutely NO spaces.
+
+If you are using the [NBT Exporter mod](https://www.curseforge.com/minecraft/mc-mods/nbtexporter), the files it produces with /exportnbtstr can be dropped straight into the folder (as long as they are named correctly; the name it suggests is usually not good).
+
+# The Old Way (for Minecraft 1.12.2 and earlier)
+
 This file allows you to define NBT data that can be added to chest loot (only, at least so far).  There are two ways to do it, the good way and the hard way.  Either way you will define a code that can be used in [[chest/loot|Loot Chests]] files to give special properties to item.
 
 ## The Good Way
