@@ -4,7 +4,7 @@ Good news, as long as you know how to make data packs its easier.
 
 Inside the data pack, create a folder data/dldungeonjbg/theming/nbt.
 
-In that folder place files with snbt strings you need; these files should contain nothing but the snbt.  Each file will become a tag that can be used on items in your chest files (also now in the data pack) withe name dldungeonsjbg:<filename> where file name is whatever you named the file.  The name of the file should only contain lower case latin letters, numbers, and the underscore -- and whatever you do, absolutely NO spaces.
+In that folder place files with snbt strings you need; these files should contain nothing but the snbt.  Each file will become a tag that can be used on items in your chest files (also now in the data pack) withe name dldungeonsjbg:<filename> where <filename> is whatever you named the file.  The name of the file should only contain lower case Latin letters, numbers, and the underscore -- and whatever you do, absolutely NO spaces.
 
 If you are using the [NBT Exporter mod](https://www.curseforge.com/minecraft/mc-mods/nbtexporter), the files it produces with /exportnbtstr can be dropped straight into the folder (as long as they are named correctly; the name it suggests is usually not good).
 
