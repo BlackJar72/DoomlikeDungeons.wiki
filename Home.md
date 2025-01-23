@@ -1,6 +1,8 @@
 # Welcome to the DoomlikeDungeons wiki!
 
-### WARNING!  Most of what is here is for older versions for Minecraft 1.12.2; a lot has changed with Minecraft 1.19.4!
+### WARNING!  Most of what is here is for older versions for Minecraft 1.12.2 and earlier; a lot has changed with Minecraft 1.19.4!
+
+Updated material showing how things work in both old and new versions is on the way.
 
 ## What is Special and Different about Doomlike Dungeons?
 
