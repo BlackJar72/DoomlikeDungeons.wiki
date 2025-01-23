@@ -1,6 +1,8 @@
 # Welcome to the DoomlikeDungeons wiki!
 
-### What is Special and Different about Doomlike Dungeons?
+### WARNING!  Most of what is here is for older versions for Minecraft 1.12.2; a lot has changed with Minecraft 1.19.4!
+
+## What is Special and Different about Doomlike Dungeons?
 
 First, there is the size some of the largest dungeons can be, big enough that you may not see the other side on default render distance.  They can be as large as 13x13 chunk (wider than the default render distance), or 208x208 blocks (that's over 43k square blocks).  While they aren't all gigantic, the biggest dungeons can have over 100 rooms.  Of course, you could make them all huge, if you want...
 
