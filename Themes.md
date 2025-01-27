@@ -1,6 +1,10 @@
 # What are Themes?
 
-Themes are a simple way to create dungeon types.  Any of the default themes can be edited however you like, or even deleted (as long as there are some themes available).  You can also create your own themes, as many as you like (just copy one and make changes).  Themes are found in the _config/DLDungeonsJBG/themes_ folder (and must be there to be read).
+Themes are a simple way to create dungeon types.  Any of the default themes can be edited however you like, or even deleted (as long as there are some themes available).  You can also create your own themes, as many as you like (just copy one and make changes).  
+
+With Minecraft 1.12.2 and earlier, themes are found in the _config/DLDungeonsJBG/themes_ folder (and must be there to be read). 
+
+With Minecraft 1.19.4 and later, themes are found in the jar, at _data/dldungeonsjbg/dldungeons/theming/themes_ and can be modified with data packs. 
 
 Technically, themes function more as meta-themes -- they provide elements that the dungeon generator can select from to create a more specific theme for the dungeon being generated.
 
@@ -16,16 +20,16 @@ This is simply the version number of the theme file format.  This is important s
 
 These fields determine where the dungeons can generate as well as special feature and the kind of dungeon it represents.
 
-### Biomes
+### Biomes (1.12.2 and earlier)
 **Biomes** lists Forge biome dictionary types where this theme can be used. This is so that they can be added to modded biome without having to know the name of the specific biome.  Note that BEACH is simply considered water and so not really used.
 
-### NotInBiomes
+### NotInBiomes (1.12.2 and earlier)
 **NotInBiomes** lists Forge biome types where this theme is not allowed to be used.  For example, overworld dungeons will forbit the type NETHER, since some mods add modded nether biomes with other types attached.
 
-### BiomeWhiteList
+### BiomeWhiteList (1.12.2 and earlier)
 **BiomeWhiteList** lists specific biome where it should be used by their Minecraft resource location.
 
-### BiomeBlackList
+### BiomeBlackList (1.12.2 and earlier)
 **BiomeBlackList** lists specific biome where it should _not_ be used by their Minecraft resource location.
 
 ### Type
@@ -33,11 +37,13 @@ These fields determine where the dungeons can generate as well as special featur
 
 Valid type descriptions include: DUNGEON, NECRO (for tomb/crypt dungeons), URBAN, FOREST, PLAINS, MOUNTAIN, SWAMP, WATER, DESERT, WASTELAND, JUNGLE, FROZEN, FIERY, NETHER, END, MUSHROOM, MAGICAL, SHADOW, and PARADISE
 
+This field exists with newer versions (for Minecraft 1.19.4 and later), but no longer do anything; they will likely be removed in the future.
+
 ### Flags
-**Flags** lists optional flag telling something that might be used to help generate the dungeon.  Currently, the only flags are SWAMP (which effects liquid placement) and HARD (which will cause chest loot to be treated as a level higher than normal to represent dungeon-wide challenges such being underwater or have difficult floors).
+**Flags** lists optional flag telling something that might be used to help generate the dungeon.  For 1.12.2 and earlier, the only flags are SWAMP (which effects liquid placement) and HARD (which will cause chest loot to be treated as a level higher than normal to represent dungeon-wide challenges such being underwater or have difficult floors).  In newer versions there is also OCEANIC (will be placed in the OCEAN) and NETHER (will be placed in the nether).
 
 ### DimensionWhitelist
-**DimensionWhitelist** lists dimensions this dungeon is restricted to, mostly for dungeons intended to generate in.
+**DimensionWhitelist** lists dimensions this dungeon is restricted to, mostly for dungeons intended to generate in. Only for Minecraft 1.12.2 and earlier, not use for newer versions.
 
 ### minY and maxY
 **minY** and **maxY** define the lowest and highest altitude for the dungeons base floor height.  The dungeon will randomly pick a number between these to use as the Y coordinate for its rooms.
@@ -147,10 +153,10 @@ This is for basic mobs (whether vanilla or modded) like skeletons, zombies, and 
 This is for slighly more dangerous basic mobs, like creepers, cave spiders, wither skeletons, blazes, and endermen.
 
 ### bruteMobs
-This is for tough, beefy mobs, or those that are otherwise very dangerous. Minefantasy, from which the label "brute" was barrowed classified its minotaurs and basilisks as "brute."  Most Dungeon mobs and many of Lycanites mobs fit here.  The only vanilla mob usually placed at this level are witches.  The vanilla mob besting fit the brute category would probably be the ravagers from Minecraft 1.14+, which seem to be roughly on par with the minotaurs mentioned above, but illagers might also fit (though spawning persistent mobs is probably a bad idea).
+This is for tough, beefy mobs, or those that are otherwise very dangerous. Minefantasy, from which the label "brute" was barrowed classified its minotaurs and basilisks as "brute."  Most Dungeon mobs and many of Lycanites mobs fit here.  Vanilla examples include witches, vindicators, and piglin bruts.
 
 ### eliteMobs
-This is for mini-boss tier mobs, really tough and possibly intelligent badies.  Minefantasy called its dragons and skeletal knights (which emulated a skilled, well equip PvP player quite well) "elite." The rakshasa and fallen angel from Dungeon Mobs would belong in this category, as would some of Lycanite's more powerful mobs.
+This is for mini-boss tier mobs, really tough and possibly intelligent badies.  Minefantasy called its dragons and skeletal knights (which emulated a skilled, well equip PvP player quite well) "elite." Vanilla mobs that probably fit well here are ravagers and illusioners.  The rakshasa and fallen angel from Dungeon Mobs would belong in this category, as would some of Lycanite's more powerful mobs.
 
 ### bossMobs
-This is for true bosses on par with The Wither and Ender Dragon; just remember huge mobs (like the Dragon) will not have room to spawn and so should not be used!  These will only be found if the difficulty is turned up in the config file, and only be common if set to level 5 ("nightmare").  This is purely a description of the mob's power level, and has nothing to do with its roll in the dungeon.  A hard or brute mob could be in the "boss" spawner on normal difficulty.  Remember, multiple "elite" minibosses together could easily be equivalent to a boss fight; similarly a Wither spawner is likely to have you fight multiple Wither bosses at once, possibly supplying more as you go, which is much harder than the normal boss battle!
+This is for true bosses on par with The Wither, warden, and Ender Dragon; just remember huge mobs (like the Dragon) will not have room to spawn and so should not be used!  These will only be found if the difficulty is turned up in the config file, and only be common if set to level 5 ("nightmare").  This is purely a description of the mob's power level, and has nothing to do with its roll in the dungeon.  A hard or brute mob could be in the "boss" spawner on normal difficulty.  Remember, multiple "elite" minibosses together could easily be equivalent to a boss fight; similarly a Wither spawner is likely to have you fight multiple Wither bosses at once, possibly supplying more as you go, which is much harder than the normal boss battle!
