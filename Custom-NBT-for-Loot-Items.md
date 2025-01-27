@@ -1,6 +1,6 @@
 # The new way (for Minecraft 1.19.4 and later)
 
-Good news, as long as you know how to make data packs its easier.  
+Good news, as long as you know how to make data packs its easier.  There is no _nbt.cfg_ with these versions.
 
 Inside the data pack, create a folder data/dldungeonjbg/theming/nbt.
 
@@ -10,7 +10,7 @@ If you are using the [NBT Exporter mod](https://www.curseforge.com/minecraft/mc-
 
 # The Old Way (for Minecraft 1.12.2 and earlier)
 
-This file allows you to define NBT data that can be added to chest loot (only, at least so far).  There are two ways to do it, the good way and the hard way.  Either way you will define a code that can be used in [[chest/loot|Loot Chests]] files to give special properties to item.
+The _nbt.cfg_ file allows you to define NBT data that can be added to chest loot (only, at least so far).  There are two ways to do it, the good way and the hard way.  Either way you will define a code that can be used in [[chest/loot|Loot Chests]] files to give special properties to item.
 
 ## The Good Way
 
