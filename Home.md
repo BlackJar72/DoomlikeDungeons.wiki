@@ -19,7 +19,7 @@ Third there is the level of proceduralism, what some people call "random" genera
 * [[Block Families]]
 * [[Loot|Loot Chests]]: chests.cfg and other chest files
 * [[Custom NBT for Loot Items]]
-* [[Commands]]
+* [[Commands (for Minecraft 1.12.2 and earlier)]]
 
 ### Accessing the Mod from Other Mods _(for mod developers)_
 
