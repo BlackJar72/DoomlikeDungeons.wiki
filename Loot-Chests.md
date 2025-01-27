@@ -22,6 +22,8 @@ Some items may have and extra bit of text at the end like so:
 
 `heal, 4  minecraft:potion,    1,  1, HEALTH1`
 
-The item is a reference to NBT tags defined in the [[nbt.cfg]] file.  These tags will be added to the item, in this example to make it a health 1 potion.
+The item is a reference to NBT tags defined in the [[Custom NBT for Loot Items]] file(s).  These tags will be added to the item, in this example to make it a health 1 potion.
 
 The main file used by most [[themes|Themes]] is the _chest.cfg_ file found in _config/DLDungeonsJBG/_.  Other files can be added in files under _config/DLDungeonsJBG/SpecialChests/_ in order to give special loot to dungeons with specific themes.  The default oceanic theme, for example, uses a different loot table because torches are useless in those dungeon while extra water breathing potions can be a lifesaver.  Want to create a magic dungeon with lots of especially magical loot?  Just make a special *.cfg file for it, put in the SpecialChest folder, and tell the theme you want to use it.
+
+For data packs (newer version) chest loot files are found at _data/dldungeonsjbg/dldungeons/theming/special_chests_ -- with _special_chests_ being retain though all chest loot files go here now.
