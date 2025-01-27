@@ -7,3 +7,5 @@
 **/dldInstallThemes** will (re)install and default themes that are missing. It will not overwriting any themes that exist.
 
 **/dldForceInstalThemes** will (re)install the default themes, overwriting any existing themes with the same name.
+
+So far, there are no commands in newer versions.
