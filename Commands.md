@@ -8,4 +8,4 @@
 
 **/dldForceInstalThemes** will (re)install the default themes, overwriting any existing themes with the same name.
 
-So far, there are no commands in newer versions.
+These commands work in mod versions 1.x.x (for Minecraft 1.12.2 and earlier); so far, there are no commands in newer (2.x.x) versions.
