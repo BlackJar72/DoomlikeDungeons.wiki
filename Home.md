@@ -20,8 +20,9 @@ Third there is the level of proceduralism, what some people call "random" genera
 * [[Loot|Loot Chests]]: chests.cfg and other chest files
 * [[Custom NBT for Loot Items]]
 * [[Commands (for Minecraft 1.12.2 and earlier)]]
+* [[Data Packs]] (Minecraft 1.19.4 and newer)
 
-### Accessing the Mod from Other Mods _(for mod developers)_
+### Accessing the Mod from Other Mods _(for mod developers; MC 1.12.3 and earlier)_
 
 * Using the [[deobf and src jars]]
 * The [API (MC 1.12.2 and earlier)]]
