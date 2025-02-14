@@ -25,7 +25,7 @@ Third there is the level of proceduralism, what some people call "random" genera
 ### Accessing the Mod from Other Mods _(for mod developers; MC 1.12.3 and earlier)_
 
 * Using the [[deobf and src jars]]
-* The [API (MC 1.12.2 and earlier)]]
+* The [[API]]
 
 ### How it Works
 
