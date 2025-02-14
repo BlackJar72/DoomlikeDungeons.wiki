@@ -15,7 +15,7 @@ Third there is the level of proceduralism, what some people call "random" genera
 ### Configuring the Mod
 
 * The [[Config File (MC 1.12.2 and earlier)]]: DLDungeonsJBG.cfg (MC 1.12.2 and earlier)
-* The [[Config File (MC 1.19.2 and Newer)]]: dldungeonsjbg-common.toml (MC 1.19.2 and newer)
+* The [[Config File (MC 1.19.2 and newer)]]: dldungeonsjbg-common.toml (MC 1.19.2 and newer)
 * [[Themes]]
 * [[Block Families]]
 * [[Loot|Loot Chests]]: chests.cfg and other chest files
