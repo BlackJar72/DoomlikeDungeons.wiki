@@ -40,9 +40,9 @@ Valid type descriptions include: DUNGEON, NECRO (for tomb/crypt dungeons), URBAN
 This field exists with newer versions (for Minecraft 1.19.4 and later), but no longer do anything; they will likely be removed in the future.
 
 ### Flags
-**Flags** lists optional flag telling something that might be used to help generate the dungeon.  For 1.12.2 and earlier, the only flags are SWAMP (which effects liquid placement) and HARD (which will cause chest loot to be treated as a level higher than normal to represent dungeon-wide challenges such being underwater or have difficult floors).  In newer versions there is also OCEANIC (will be placed in the OCEAN) and NETHER (will be placed in the nether).
+**Flags** lists optional flag telling something that might be used to help generate the dungeon.  For 1.12.2 and earlier, the only flags are SWAMP (which effects liquid placement) and HARD (which will cause chest loot to be treated as a level higher than normal to represent dungeon-wide challenges such being underwater or have difficult floors), and EASY (chest loot will be treat as a level lower than normal).  In newer versions there is also OCEANIC (will be placed in the OCEAN) and NETHER (will be placed in the nether).
 
-### DimensionWhitelist
+### DimensionWhitelist (1.12.2 and earlier)
 **DimensionWhitelist** lists dimensions this dungeon is restricted to, mostly for dungeons intended to generate in. Only for Minecraft 1.12.2 and earlier, not use for newer versions.
 
 ### minY and maxY
@@ -63,10 +63,14 @@ The meaning of the sizes is as follows:
 * **Large** dungeons are 11x11 chunks (176 x 176 blocks)
 * **Huge** dungeons are 13x13 chunks (208 x 208 blocks)
 
-Larger dungeons will have both more rooms and larger rooms, more total chests and spawners, and more hub rooms that may be either entrances or "boss"/"loot" room.
+Larger dungeons will have both more rooms and larger rooms, more total chests and spawners, and more hub rooms that may be either entrances or "boss"/"loot" room.  Roughly, making a dungeon four times as big will give about twice as many room averaging about twice the area each.
 
 ### ChestsFile
 **[[ChestsFile|Loot Chests]]** lists the chest file to use, in case a theme should generate with special loot.
+
+With game versions 1.12.2 and earlier (mod version 1.x.x) this is the actual name of the file, such as "chests.cfg".
+
+For game versions 1.19.2 and newer (mod version 2.x.x) this will be the this mods id, a colon, and the name of the chest file without its extension, such as "dldungeonsjbg:chests".
 
 ### buildFoundation
 buildFoundation if present and true the dungeon will build platforms under itself until hitting some kind of ground material (such as stone or dirt).  This is intended for outdoor/above ground dungeons.  The only default theme to use this is nether.
