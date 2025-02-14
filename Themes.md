@@ -4,7 +4,7 @@ Themes are a simple way to create dungeon types.  Any of the default themes can 
 
 With Minecraft 1.12.2 and earlier, themes are found in the _config/DLDungeonsJBG/themes_ folder (and must be there to be read). 
 
-With Minecraft 1.19.4 and later, themes are found in the jar, at _data/dldungeonsjbg/dldungeons/theming/themes_ and can be modified with data packs. 
+With Minecraft 1.19.2 and later, themes are found in the jar, at _data/dldungeonsjbg/dldungeons/theming/themes_ and can be modified with data packs. 
 
 Technically, themes function more as meta-themes -- they provide elements that the dungeon generator can select from to create a more specific theme for the dungeon being generated.
 
